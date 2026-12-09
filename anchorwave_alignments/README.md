@@ -6,12 +6,12 @@ Commands used to make the pairwise whole-genome alignments shown as synteny trac
 
 | Tool | Version |
 | --- | --- |
-| AnchorWave | [version] |
-| minimap2 | [version] |
-| wgatools | [version] |
+| AnchorWave | 1.2.5 |
+| minimap2 | 2.25 |
+| wgatools | 0.1.0 |
 | Python 2.7 + `anchorwave-maf-swap.py` (from the AnchorWave repository, `scripts/`) | [AnchorWave commit or version] |
-| UCSC kent tools (optional, step 6) | [version] |
-| JBrowse 2 | [version] |
+| UCSC kentutils (optional, step 6) | 302.1.0 |
+| JBrowse 2 | 4.3.0 |
 
 ## Inputs
 
