@@ -1,7 +1,11 @@
 # Paths used by all steps. Edit these, then run each step from this folder.
 
-# Folder with <assembly>.fa and <assembly>.gff3 for every assembly in genomes.txt
-INPUT_DIR=/path/to/assemblies
+# Folder with the files downloaded from MaizeGDB (uncompressed):
+#   <assembly>.fa  and  <assembly>_<annotation version>.gff3  (e.g. Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.gff3)
+DOWNLOAD_DIR=/path/to/downloads
+
+# Folder that step 00 fills with links named <assembly>.fa and <assembly>.gff3
+INPUT_DIR=/path/to/inputs
 
 # Working/output folder; steps create subfolders here
 WORK_DIR=/path/to/work
