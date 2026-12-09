@@ -97,8 +97,8 @@ PAF files are named `<query>_<target>_validated_formatted_rename.paf`, listing t
 ### [Plugin name]
 
 - **What it does:** [one or two sentences, and where it appears on the MaizeGDB site]
-- **Source:** [`plugins/<plugin-name>/`](plugins/)
-- **Version:** [release tag]; tested with JBrowse 2 [version]
+- **Source:** [`plugins/`](plugins/)
+- **Version:** [release tag]; tested with JBrowse 2 4.3.0
 - **Build and install:** [commands, e.g. `yarn install && yarn build`, then add to the JBrowse 2 `config.json` under `plugins`]
 - **Configuration:** [example config snippet or link]
 
