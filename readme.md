@@ -2,8 +2,6 @@
 
 Configuration, plugins and data-preparation workflows for the [MaizeGDB JBrowse 2 genome browsers](https://maizegdb.org/genomebrowser). MaizeGDB hosts JBrowse 2 instances for 43 *Zea* assemblies, each with gene annotation and pairwise whole-genome alignment (synteny) tracks against every other assembly.
 
-If you use these resources, please cite: [manuscript citation, NAR Genomics and Bioinformatics, 2026] and this repository ([Zenodo DOI]).
-
 ## Contents
 
 | Folder | What it holds |
@@ -113,8 +111,16 @@ PAF files are named `<query>_<target>_validated_formatted_rename.paf`, listing t
 
 ## Related resources
 
-- [MaizeGDB Pangenome Viewer]([VIEWER_REPO_URL]), which links to these browsers from its results pages
+- [MaizeGDB Pangenome Viewer](https://pangenome-viewer.maizegdb.org/), which links to these browsers from its results pages
 - [MaizeGDB](https://www.maizegdb.org)
+
+## Citation
+
+If you use the MaizeGDB Pangenome Viewer in your research, please cite:
+
+Portwood et al, 2027. Visualizing and integrating linear and graph pangenomes at the Maize Genetics and Genomics Database. *bioRxiv* (2026). https://www.biorxiv.org/content/10.64898/2026.08.31.748368v1.full (preprint)
+
+Software archive: [Zenodo DOI for this release]
 
 ## License
 
